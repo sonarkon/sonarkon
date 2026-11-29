@@ -18,13 +18,13 @@ Shrinks videos to a target size, tuned to Vimeo's upload specs. It encodes H.265
 ![MIT](https://img.shields.io/badge/license-MIT-blue)
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sonarkon/Kerf-O-Matic-9000"><img src="assets/kerf.jpg" alt="Kerf-O-Matic 9000"></a>
+<a href="https://github.com/sonarkon/Kerf-O-Matic"><img src="assets/kerf.jpg" alt="Kerf-O-Matic"></a>
 
 <sub>FABRICATION · BROWSER</sub>
-### [Kerf-O-Matic 9000](https://github.com/sonarkon/Kerf-O-Matic-9000)
-Laser-cut living-hinge patterns for cylinders and pendant lampshades. It estimates how far each pattern will bend, previews it in 3D and exports SVG, STL and OBJ – all in a single HTML file.
+### [Kerf-O-Matic](https://github.com/sonarkon/Kerf-O-Matic)
+Laser-cut living-hinge patterns for cylinders and pendant lampshades. It estimates how far each pattern will bend, previews it in 3D, draws dimensioned plans and exports SVG, STL, OBJ and PDF – all in a single HTML file.
 
-▶ **[Open in browser](https://sonarkon.github.io/Kerf-O-Matic-9000/)**
+▶ **[Open in browser](https://sonarkon.github.io/Kerf-O-Matic/)**
 
 ![HTML/JS](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![MIT](https://img.shields.io/badge/license-MIT-blue)

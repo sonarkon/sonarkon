@@ -7,5 +7,6 @@ Card generator for the profile README (800×400, rendered at 2× = 1600×800).
 
 Cards made from existing art:
 - Common Shrew and Dome-Sim use those repos' social-preview images, downscaled.
-- Kerf-O-Matic 9000 combines readme-banner.png with a strip of kerf-o-matic-2d.jpg.
+- Kerf-O-Matic: `kerf-o-matic.html` with `kerf-lamp.png`, a glowing lamp rendered with the app's own 3D view
+  (the same page renders the repo's social preview at 1.6× and its 4:1 README banner at 1280×320).
 - `moon.jpg` comes from HOPE-TV (hopetv/data/05_mond_3.jpg).

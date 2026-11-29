@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100vw;height:100vh;overflow:hidden;background:#141211}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#f3eee6;position:relative}
+#bg{position:absolute;inset:0}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,170,70,.34),rgba(255,140,40,.10) 55%,rgba(20,18,17,0) 100%)}
+.cord{position:absolute;width:2px;background:linear-gradient(#3a332c,#8a7356)}
+.lamp{position:absolute;filter:drop-shadow(0 0 26px rgba(255,176,80,.55)) drop-shadow(0 0 70px rgba(255,150,50,.28))}
+.l{position:absolute}
+.over{font-weight:700;letter-spacing:.22em;color:#e3703f}
+h1{font-weight:700;letter-spacing:-.02em;line-height:1}
+h1 b{color:#e3703f;font-weight:700}
+p{color:#d8d1c6;line-height:1.38}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-weight:700;color:#f3eee6;border:1px solid rgba(243,238,230,.22);background:rgba(255,255,255,.04);border-radius:20px}
+</style></head><body>
+<svg id="bg"></svg>
+<div class="glow" id="glow"></div><div class="cord" id="cord"></div><img class="lamp" id="lamp" src="kerf-lamp.png">
+<div class="l" id="txt"><div class="over">LASER-CUT LIVING HINGES</div><h1>Kerf-<b>O</b>-Matic</h1><p id="desc"></p><div class="tags" id="tags"></div></div>
+<script>
+const W=innerWidth,H=innerHeight,kind=location.hash.slice(1)||'card', wide=W/H>3;
+// faint kerf pattern: staggered pill slots, fading in towards the lamp
+const svg=document.getElementById('bg'); svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+const lampCx=wide?W*0.82:W*0.79;
+let g='', pitch=wide?H*0.05:H*0.045, sl=pitch*5.2, gap=pitch*0.9;
+for(let k=0,x=pitch/2;x<W+pitch;k++,x+=pitch){
+  const t=Math.max(0,Math.min(1,(x-W*0.30)/(W*0.35))); if(t<=0) continue;
+  const off=(k%2)*(sl+gap)/2;
+  for(let y=-sl+off-((sl+gap)); y<H+sl; y+=sl+gap){
+    const near=Math.max(0,1-Math.abs(x-lampCx)/(W*0.5));
+    g+=`<rect x="${x-1.6}" y="${y}" width="3.2" height="${sl}" rx="1.6" fill="#f3c27a" opacity="${(0.05+0.10*near)*t}"/>`;
+  }
+}
+svg.innerHTML=g;
+const lamp=document.getElementById('lamp'), cord=document.getElementById('cord'), glow=document.getElementById('glow');
+// lamp image is 1200x1600 with the lamp at x 306..894, y 169..1424
+const lh=H*0.74, s=lh/(1424-169), iw=1200*s, ih=1600*s;
+const lt=H*0.14;
+lamp.style.width=iw+'px'; lamp.style.left=(lampCx-iw/2)+'px'; lamp.style.top=(lt-169*s)+'px';
+cord.style.left=(lampCx-1)+'px'; cord.style.top='0px'; cord.style.height=(lt+12*s)+'px';
+const gs=lh*1.5; glow.style.width=glow.style.height=gs+'px'; glow.style.left=(lampCx-gs/2)+'px'; glow.style.top=(lt+lh*0.45-gs/2)+'px';
+// text
+const u=H/400, txt=document.getElementById('txt');
+const desc=wide?'Kerf-bending patterns for cylinders and lampshades – right in your browser.':'Kerf-bending patterns for cylinders and pendant lampshades – right in your browser.';
+document.getElementById('desc').textContent=desc;
+const tags=wide?[]:['Bendability estimate','Lamp parts & drawings','SVG · STL · OBJ · PDF'];
+document.getElementById('tags').innerHTML=tags.map(t=>`<span>${t}</span>`).join('');
+const su=wide?H/320:u;
+txt.style.left=(wide?64*su:46*u)+'px'; txt.style.width=(wide?W*0.62:W*0.64)+'px';
+document.querySelector('.over').style.fontSize=(wide?13:11.5)*su+'px';
+document.querySelector('h1').style.fontSize=(wide?84:66)*su+'px';
+document.querySelector('h1').style.marginTop=(wide?14:14)*su+'px';
+const p=document.getElementById('desc'); p.style.fontSize=(wide?21:17)*su+'px'; p.style.marginTop=(wide?18:18)*su+'px'; p.style.maxWidth=(wide?W*0.62:W*0.5)+'px';
+const tg=document.getElementById('tags'); tg.style.marginTop=22*su+'px'; tg.style.gap=8*su+'px';
+for(const s of tg.children){s.style.fontSize=11.5*su+'px'; s.style.padding=`${5*su}px ${11*su}px`;}
+{ const r=txt.getBoundingClientRect(); txt.style.top=((H-r.height)/2)+'px'; document.body.dataset.ready=1; }
+</script></body></html>
