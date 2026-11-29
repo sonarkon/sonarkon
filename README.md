@@ -51,6 +51,8 @@ Turns audio into animated waveform videos for Reels, Shorts and YouTube. Scope, 
 ### [Star-O-Matic](https://github.com/sonarkon/star-o-matic)
 Paper stars to laser-cut, fold and glue: window stars and 25-point advent stars with cut-out patterns, a 3D preview with light and exploded views, and a dimensioned construction plan. Sister of Kerf-O-Matic.
 
+▶ **[Open in browser](https://sonarkon.github.io/star-o-matic/)**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![MIT](https://img.shields.io/badge/license-MIT-blue)
 </td>
