@@ -51,7 +51,7 @@ Shrinks videos to a target size, tuned to Vimeo's upload specs. It encodes H.265
 </tr>
 </table>
 
-### Fabrication
+### Laser cutting
 
 <table>
 <tr>
