@@ -4,7 +4,36 @@ I build small tools for stage and video. I take apart electronics to make them d
 
 ## Software
 
+### Media tools
+
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sonarkon/Wellensalat"><img src="assets/wellensalat.jpg" alt="Wellensalat"></a>
+
+<sub>VIDEO · BROWSER</sub>
+### [Wellensalat](https://github.com/sonarkon/Wellensalat)
+Turns audio into animated waveform videos for Reels, Shorts and YouTube. Scope, X-Y, spectrum and waterfall in a phosphor or Hitchhiker look, with cut and cross-fades, subtitles from in-browser speech recognition and MP4 export.
+
+▶ **[Open in browser](https://sonarkon.github.io/Wellensalat/)**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white)
+![MIT](https://img.shields.io/badge/license-MIT-blue)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sonarkon/crop-o-matic"><img src="assets/crop-o-matic.jpg" alt="Crop-O-Matic"></a>
+
+<sub>IMAGE · BROWSER</sub>
+### [Crop-O-Matic](https://github.com/sonarkon/crop-o-matic)
+Cuts comic pages into Instagram carousel slides. Lay 4:5, 1:1 or 1.91:1 frames over the panels, split wide panels into seamless swipeable slides, mask crops, sharpen and check a live post preview.
+
+▶ **[Open in browser](https://sonarkon.github.io/crop-o-matic/)**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![MIT](https://img.shields.io/badge/license-MIT-blue)
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/sonarkon/Common-Shrew"><img src="assets/common-shrew.jpg" alt="Common Shrew"></a>
@@ -18,6 +47,15 @@ Shrinks videos to a target size, tuned to Vimeo's upload specs. It encodes H.265
 ![MIT](https://img.shields.io/badge/license-MIT-blue)
 </td>
 <td width="50%" valign="top">
+</td>
+</tr>
+</table>
+
+### Fabrication
+
+<table>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/sonarkon/Kerf-O-Matic"><img src="assets/kerf.jpg" alt="Kerf-O-Matic"></a>
 
 <sub>FABRICATION · BROWSER</sub>
@@ -27,21 +65,6 @@ Laser-cut living-hinge patterns for cylinders and pendant lampshades. It estimat
 ▶ **[Open in browser](https://sonarkon.github.io/Kerf-O-Matic/)**
 
 ![HTML/JS](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![MIT](https://img.shields.io/badge/license-MIT-blue)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/sonarkon/Wellensalat"><img src="assets/wellensalat.jpg" alt="Wellensalat"></a>
-
-<sub>VIDEO · BROWSER</sub>
-### [Wellensalat](https://github.com/sonarkon/Wellensalat)
-Turns audio into animated waveform videos for Reels, Shorts and YouTube. Scope, X-Y, spectrum and waterfall in a phosphor or Hitchhiker look, with cut and cross-fades, subtitles from in-browser speech recognition and MP4 export.
-
-▶ **[Open in browser](https://sonarkon.github.io/Wellensalat/)**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white)
 ![MIT](https://img.shields.io/badge/license-MIT-blue)
 </td>
 <td width="50%" valign="top">
