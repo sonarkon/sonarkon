@@ -58,7 +58,7 @@ Shrinks videos to a target size, tuned to Vimeo's upload specs. It encodes H.265
 <td width="50%" valign="top">
 <a href="https://github.com/sonarkon/Kerf-O-Matic"><img src="assets/kerf.jpg" alt="Kerf-O-Matic"></a>
 
-<sub>FABRICATION · BROWSER</sub>
+<sub>LASER CUTTING · BROWSER</sub>
 ### [Kerf-O-Matic](https://github.com/sonarkon/Kerf-O-Matic)
 Laser-cut living-hinge patterns for cylinders and pendant lampshades. It estimates how far each pattern will bend, previews it in 3D, draws dimensioned plans and exports SVG, STL, OBJ and PDF – all in a single HTML file.
 
@@ -70,7 +70,7 @@ Laser-cut living-hinge patterns for cylinders and pendant lampshades. It estimat
 <td width="50%" valign="top">
 <a href="https://github.com/sonarkon/star-o-matic"><img src="assets/star-o-matic.jpg" alt="Star-O-Matic"></a>
 
-<sub>FABRICATION · BROWSER</sub>
+<sub>LASER CUTTING · BROWSER</sub>
 ### [Star-O-Matic](https://github.com/sonarkon/star-o-matic)
 Paper stars to laser-cut, fold and glue: window stars and 25-point advent stars with cut-out patterns, a 3D preview with light and exploded views, and a dimensioned construction plan. Sister of Kerf-O-Matic.
 
